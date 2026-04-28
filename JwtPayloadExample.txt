@@ -1,0 +1,12 @@
+test the api by using the following payload on Jwt.io
+
+{
+  "sub": "user-123",
+  "email": "user@example.com",
+  "name": "John Doe",
+  "role": "admin",
+  "iat": 1704067200,
+  "exp": 2000000000,
+  "iss": "UserManagementAPI",
+  "aud": "UserManagementAPI"
+}
